@@ -11,4 +11,5 @@ There is no gradle task for removing all samples from the phone unfortunately bu
 ``grep -r package --include="AndroidManifest.xml"|grep -oE '"org.gearvrf.*'|xargs -n 1 adb uninstall``. Should remove all but the accessibility sample.
 
 **Copying Oculus signature files**
+
 Define OCULUS_SIGS_DIRECTORY in your global gradle.properties and specify a path where you have stored your Oculus signature files (oculussig_*). All the signature files in the specified directory will be automatically copied to the sample's assets subdirectory and included in the apk.
