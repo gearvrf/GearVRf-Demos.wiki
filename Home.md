@@ -1,4 +1,4 @@
-# Builds tips
+# Build tips
 
 **Building all samples**
 
