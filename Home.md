@@ -2,11 +2,11 @@
 
 **Building all samples**
 
-There is a gradle project at the repo's root. Since the projects are independent gradle's parallel module builds are enabled; speeds up the process nicely.
+There is a gradle project at the repo's root.
 
-./gradlew assembleDebug would build all the samples we have
-./gradlew installDebug would install all the samples to the connected phone
-./gradlew uninstallDebug tries to uninstall the samples
+- ./gradlew assembleDebug would build all the samples we have
+- ./gradlew installDebug would install all the samples to the connected phone
+- ./gradlew uninstallDebug tries to uninstall the samples
 
 **Copying Oculus signature files**
 
